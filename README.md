@@ -9,6 +9,10 @@ on every push.
 gallery: [All Projects](https://thatsajit.github.io/#all) · [Web Testing](https://thatsajit.github.io/#ui) ·
 [API Testing](https://thatsajit.github.io/#api), with per-framework tabs, a domain filter and live CI badges.
 
+**Umbrella repositories** (every framework merged in with `git subtree`, history kept, one CI matrix per repo):
+[web-testing-portfolio](https://github.com/ThatsAjit/web-testing-portfolio) (16 UI frameworks) ·
+[api-testing-portfolio](https://github.com/ThatsAjit/api-testing-portfolio) (8 API frameworks).
+
 Three frameworks, eight domains, 24 repositories:
 
 | Domain | Selenium + Java (Cucumber) | Playwright + C# (Reqnroll) | REST Assured + Java (Cucumber) |
