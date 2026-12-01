@@ -5,7 +5,11 @@ per framework and business domain, every one of them BDD (Gherkin features, Page
 service classes, per-scenario context injection) with a GitHub Actions workflow that runs the suite
 on every push.
 
-Three frameworks, eight domains, 22 repositories:
+**Portfolio site:** [thatsajit.github.io](https://thatsajit.github.io) groups all of this as a project
+gallery: [All Projects](https://thatsajit.github.io/#all) · [Web Testing](https://thatsajit.github.io/#ui) ·
+[API Testing](https://thatsajit.github.io/#api), with per-framework tabs, a domain filter and live CI badges.
+
+Three frameworks, eight domains, 24 repositories:
 
 | Domain | Selenium + Java (Cucumber) | Playwright + C# (Reqnroll) | REST Assured + Java (Cucumber) |
 |---|---|---|---|
