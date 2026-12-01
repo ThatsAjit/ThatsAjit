@@ -13,6 +13,10 @@ gallery: [All Projects](https://thatsajit.github.io/#all) · [Web Testing](https
 [web-testing-portfolio](https://github.com/ThatsAjit/web-testing-portfolio) (16 UI frameworks) ·
 [api-testing-portfolio](https://github.com/ThatsAjit/api-testing-portfolio) (8 API frameworks).
 
+**AI-assisted framework:** [ai-assisted-selenium-java](https://github.com/ThatsAjit/ai-assisted-selenium-java) extends the
+reservation Selenium framework with Claude: self-healing locators, failure triage in the report and scenario
+drafting from plain English, with a heuristic offline mode so CI stays green without an API key.
+
 Three frameworks, eight domains, 24 repositories:
 
 | Domain | Selenium + Java (Cucumber) | Playwright + C# (Reqnroll) | REST Assured + Java (Cucumber) |
