@@ -16,9 +16,9 @@ gallery: [All Projects](https://thatsajit.github.io/#all) · [Web Testing](https
 **AI-assisted frameworks** (Claude via the Anthropic SDKs, each with a heuristic offline mode so CI stays green without an API key):
 [ai-assisted-selenium-java](https://github.com/ThatsAjit/ai-assisted-selenium-java) (self-healing locators, failure triage, scenario drafting) ·
 [ai-assisted-playwright-dotnet](https://github.com/ThatsAjit/ai-assisted-playwright-dotnet) (same, on Playwright + C#) ·
-[ai-assisted-restassured-java](https://github.com/ThatsAjit/ai-assisted-restassured-java) (self-healing response field paths, triage from the HTTP transcript, drafting).
+[ai-assisted-restassured-java](https://github.com/ThatsAjit/ai-assisted-restassured-java) (self-healing response field paths, triage from the HTTP transcript, drafting). The drug-management and OTT rows below carry the same AI layer in all three frameworks and run against two demo apps built for this portfolio ([MedStock Pharmacy](https://thatsajit.github.io/demo/pharmacy/), [StreamBox](https://thatsajit.github.io/demo/ott/)) and the public openFDA and TVMaze APIs.
 
-Three frameworks, eight domains, 24 repositories:
+Three frameworks, ten domains, 30 domain repositories (plus the three AI-assisted reference frameworks and two umbrella repositories):
 
 | Domain | Selenium + Java (Cucumber) | Playwright + C# (Reqnroll) | REST Assured + Java (Cucumber) |
 |---|---|---|---|
@@ -30,6 +30,8 @@ Three frameworks, eight domains, 24 repositories:
 | Enterprise / CRM | [enterprise-selenium-java](https://github.com/ThatsAjit/enterprise-selenium-java) | [enterprise-playwright-dotnet](https://github.com/ThatsAjit/enterprise-playwright-dotnet) | [enterprise-restassured-java](https://github.com/ThatsAjit/enterprise-restassured-java) |
 | Mobile services | [mobile-selenium-java](https://github.com/ThatsAjit/mobile-selenium-java) | [mobile-playwright-dotnet](https://github.com/ThatsAjit/mobile-playwright-dotnet) | [mobile-restassured-java](https://github.com/ThatsAjit/mobile-restassured-java) |
 | Reservation systems | [reservation-selenium-java](https://github.com/ThatsAjit/reservation-selenium-java) | [reservation-playwright-dotnet](https://github.com/ThatsAjit/reservation-playwright-dotnet) | [reservation-restassured-java](https://github.com/ThatsAjit/reservation-restassured-java) |
+| Drug management (AI-assisted, MedStock Pharmacy demo / openFDA) | [drug-management-selenium-java](https://github.com/ThatsAjit/drug-management-selenium-java) | [drug-management-playwright-dotnet](https://github.com/ThatsAjit/drug-management-playwright-dotnet) | [drug-management-restassured-java](https://github.com/ThatsAjit/drug-management-restassured-java) |
+| OTT platforms (AI-assisted, StreamBox demo / TVMaze) | [ott-selenium-java](https://github.com/ThatsAjit/ott-selenium-java) | [ott-playwright-dotnet](https://github.com/ThatsAjit/ott-playwright-dotnet) | [ott-restassured-java](https://github.com/ThatsAjit/ott-restassured-java) |
 
 Browse by framework: [selenium-java](https://github.com/ThatsAjit?tab=repositories&q=topic%3Aselenium-java) ·
 [playwright-dotnet](https://github.com/ThatsAjit?tab=repositories&q=topic%3Aplaywright-dotnet) ·
