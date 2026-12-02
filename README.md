@@ -13,9 +13,10 @@ gallery: [All Projects](https://thatsajit.github.io/#all) · [Web Testing](https
 [web-testing-portfolio](https://github.com/ThatsAjit/web-testing-portfolio) (16 UI frameworks) ·
 [api-testing-portfolio](https://github.com/ThatsAjit/api-testing-portfolio) (8 API frameworks).
 
-**AI-assisted framework:** [ai-assisted-selenium-java](https://github.com/ThatsAjit/ai-assisted-selenium-java) extends the
-reservation Selenium framework with Claude: self-healing locators, failure triage in the report and scenario
-drafting from plain English, with a heuristic offline mode so CI stays green without an API key.
+**AI-assisted frameworks** (Claude via the Anthropic SDKs, each with a heuristic offline mode so CI stays green without an API key):
+[ai-assisted-selenium-java](https://github.com/ThatsAjit/ai-assisted-selenium-java) (self-healing locators, failure triage, scenario drafting) ·
+[ai-assisted-playwright-dotnet](https://github.com/ThatsAjit/ai-assisted-playwright-dotnet) (same, on Playwright + C#) ·
+[ai-assisted-restassured-java](https://github.com/ThatsAjit/ai-assisted-restassured-java) (self-healing response field paths, triage from the HTTP transcript, drafting).
 
 Three frameworks, eight domains, 24 repositories:
 
